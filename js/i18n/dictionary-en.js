@@ -462,9 +462,7 @@ window.M2_I18N_EN={
 "임원 리본 부착 가능":"Committee ribbons can be attached",
 "플라스틱 케이스":"Plastic holder",
 "인쇄":"Print",
-"양면인쇄 (15mm)":"Double-sided (15mm)",
 "줄":"Lanyard",
-"양멜빵":"Double-strap lanyard",
 "좌장·연자 구분 띠":"Chair / speaker band",
 "참가확인증":"Certificate of attendance",
 "참 가 확 인 증":"CERTIFICATE OF ATTENDANCE",
@@ -1837,5 +1835,7 @@ window.M2_I18N_EN={
 "줄과 집게를 연결한 종이 명찰 시안, 학회 로고와 등록번호·소속·이름·출결체크용 QR·FACULTY 띠에 직책 리본을 단 모습":"Paper badge mock-up with lanyard clips: society logo, registration number, affiliation, name, attendance QR and FACULTY band, with role ribbons attached",
 "투명 케이스에 넣고 줄·집게를 단 케이스 명찰 시안, 행사 로고와 소속·이름·출결체크용 QR":"Case badge mock-up in a clear holder with lanyard clips: event logo, affiliation, name and attendance QR",
 "투명 케이스에 넣고 줄·집게를 단 케이스 명찰 시안, 학회 추계학술대회 로고와 소속·이름·출결체크용 QR":"Case badge mock-up in a clear holder with lanyard clips: society autumn conference logo, affiliation, name and attendance QR",
-"투명 케이스 아래로 좌장 띠지가 나온 케이스 명찰 시안, 학술대회 로고와 소속·이름·출결체크용 QR":"Case badge mock-up with a chair ribbon below the clear holder: conference logo, affiliation, name and attendance QR"
+"투명 케이스 아래로 좌장 띠지가 나온 케이스 명찰 시안, 학술대회 로고와 소속·이름·출결체크용 QR":"Case badge mock-up with a chair ribbon below the clear holder: conference logo, affiliation, name and attendance QR",
+"명찰줄":"Lanyard",
+"기본 남색 9mm · 로고 인쇄 가능(세부 내용 협의)":"Navy 9mm by default · logo printing available (details agreed per event)"
 };
