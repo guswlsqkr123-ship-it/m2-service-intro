@@ -16,4 +16,6 @@ document.addEventListener("click",e=>{const a=e.target.closest('a[href^="#"]');i
 const h=(location.hash||"").slice(1);let start="intro";if(h){const t=document.getElementById(h);const sec=t&&t.closest("section.band");if(ids.includes(h))start=h;else if(sec&&ids.includes(sec.id))start=sec.id}
 show(start,start!=="overview"&&!ids.includes(h));if(ids.includes(h)&&h!=="overview")window.scrollTo(0,0);
 document.querySelector(".nlogo")?.addEventListener("click",()=>show("intro"));
+/* 뒤로 가기·탭 복원으로 이전 화면이 그대로 돌아와도 첫 화면(인트로)부터 시작 */
+addEventListener("pageshow",e=>{if(e.persisted)show("intro")});
 })()
