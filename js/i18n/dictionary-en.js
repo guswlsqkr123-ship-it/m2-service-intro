@@ -1576,7 +1576,6 @@ window.M2_I18N_EN={
 "셀프출력에 사용한 노트북에서 프로그램만 전환해 운영합니다.":"The self-print laptops simply switch programs.",
 "앱 다운로드는 공식 앱으로, 강의록은 PDF 보기로 연결됩니다":"App link opens the official app; notes open the PDF viewer",
 "플라스틱 케이스에 넣은 학술대회 명찰, 행사명·일정·강좌 띠 아래 이름과 소속, 출결 QR":"Congress badge in a plastic case with the event name, date and course band above the name, affiliation and attendance QR",
-"휴대폰 번호 뒤 4자리":"Last 4 digits of phone number",
 "크롬·엣지·사파리 최신 버전 권장":"Latest Chrome, Edge or Safari recommended",
 "기술지원":"Tech support",
 "새로고침":"Refresh",
@@ -1818,15 +1817,11 @@ window.M2_I18N_EN={
 "현장등록자가 많을 때":"When on-site registrations are many",
 "결제 확인 후 QR코드 문자를 받아 사전등록자와 같은 방식으로 셀프출력":"After payment, receive a QR by text and self-print like pre-registered attendees",
 "처리 순서":"Order",
-"사전등록하신 면허번호로 로그인합니다.":"Log in with the license number you registered.",
-"로그인 방식":"Log-in method",
-"면허번호가 없는 경우":"No license number",
-"면허번호가 없는 분은 성함과 휴대폰 번호 뒤 4자리로 로그인합니다.":"Without a license number, log in with your name and the last 4 digits of your phone number.",
 "어떤 방식으로 등록하든 데스크 결제 확인, 명찰 출력, 입장 순서로 처리합니다. 현장등록자가 많을 때는 결제 확인 후 QR코드 문자를 받아 셀프출력으로 명찰을 받을 수도 있습니다.":"Whichever way people register, the desk checks payment, prints the badge, then records entry. When on-site registrations are many, registrants can receive a QR by text after payment and self-print their badge.",
 "65세 이상(무료 · 신분증 확인)":"Aged 65+ (free · ID checked)",
 "퇴장시간이 갱신되었습니다.":"Check-out time updated.",
 "이미 이 시각으로 퇴장 기록되어 있습니다.":"Check-out is already recorded at this time.",
-"사전등록하신 면허번호로 로그인합니다. 면허번호가 없는 분은 성함과 휴대폰 번호 뒤 4자리로 로그인합니다.":"Attendees log in with their registered license number. Those without one log in with their name and the last 4 digits of their phone number.",
+"사전등록하신 성함과 면허번호로 로그인합니다.":"Log in with the name and license number you pre-registered with.",
 "줄과 집게를 연결한 종이 명찰 시안, 학술대회 로고와 소속·이름·출결체크용 QR·직책 띠·강의록 다운로드 QR":"Paper badge mock-up with lanyard clips: congress logo, affiliation, name, attendance QR, role band and lecture-PDF QR",
 "줄과 집게를 연결한 종이 명찰 시안, 학회 로고와 소속·이름·출결체크용 QR·참가자 띠":"Paper badge mock-up with lanyard clips: society logo, affiliation, name, attendance QR and participant band",
 "독립 촬영 공간":"Separate filming room",
@@ -1837,5 +1832,7 @@ window.M2_I18N_EN={
 "투명 케이스에 넣고 줄·집게를 단 케이스 명찰 시안, 학회 추계학술대회 로고와 소속·이름·출결체크용 QR":"Case badge mock-up in a clear holder with lanyard clips: society autumn conference logo, affiliation, name and attendance QR",
 "투명 케이스 아래로 좌장 띠지가 나온 케이스 명찰 시안, 학술대회 로고와 소속·이름·출결체크용 QR":"Case badge mock-up with a chair ribbon below the clear holder: conference logo, affiliation, name and attendance QR",
 "명찰줄":"Lanyard",
-"기본 남색 9mm · 로고 인쇄 가능(세부 내용 협의)":"Navy 9mm by default · logo printing available (details agreed per event)"
+"기본 남색 9mm · 로고 인쇄 가능(세부 내용 협의)":"Navy 9mm by default · logo printing available (details agreed per event)",
+"면허번호가 없는 선생님께서는 휴대폰 번호 뒤 4자리를 입력해 주세요.":"If you do not have a license number, please enter the last 4 digits of your phone number.",
+"사전등록하신 성함과 면허번호로 로그인합니다. 면허번호가 없는 분은 휴대폰 번호 뒤 4자리를 입력합니다.":"Log in with the name and license number you pre-registered with. Without a license number, enter the last 4 digits of your phone number."
 };

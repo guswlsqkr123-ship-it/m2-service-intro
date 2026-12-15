@@ -325,11 +325,6 @@ if(B&&P5){
   if(first)later(()=>{if(S.qs.indexOf(o)<0)return;o.st=2;paintQA();toast(t("좌장이 내 질문을 골랐습니다 · 송출 화면에 크게 나옵니다","The chair picked your question · it is now large on the broadcast"));if(o.k==="s2")later(startVote,2600)},3200)};
 
  /* 이벤트 연결 */
- /* 로그인 방식: 면허번호 / 면허번호가 없는 경우(성함+휴대폰 뒤 4자리) */
- $("wbLf").addEventListener("click",e=>{const b=e.target.closest(".wl-tb button");if(!b)return;const m=b.dataset.m;
-  $("wbLf").querySelectorAll(".wl-tb button").forEach(x=>x.setAttribute("aria-pressed",x===b));
-  $("wbLf").querySelectorAll("label[data-m]").forEach(l=>l.hidden=l.dataset.m!==m);
-  $("wbLf").querySelector(":scope>p").textContent=m==="lic"?"사전등록하신 면허번호로 로그인합니다.":"면허번호가 없는 분은 성함과 휴대폰 번호 뒤 4자리로 로그인합니다."});
  $("wbLf").addEventListener("submit",e=>{e.preventDefault();if(S.v==="app")return;showV("app");showS("prog");mark(0);paint();
   toast(t("로그인되었습니다 · 들으실 세션의 강의장 입장하기를 선택해 주세요","Logged in · choose Enter room for a session"))});
  navs.forEach(b=>b.addEventListener("click",()=>{showS(b.dataset.s);if(b.dataset.s==="prog")progHint()}));

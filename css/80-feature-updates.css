@@ -1770,10 +1770,6 @@ section.band .sey{display:none}
    [opsRules]
    ====================================================================== */
 .sp-rule{display:flex;gap:10px;align-items:flex-start;margin:16px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-size:14.5px;line-height:1.6;color:var(--ink)}
-.wl-f label[hidden]{display:none}
-.wl-tb{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:4px;border-radius:10px;background:#eef3f9}
-.wl-tb button{font:inherit;font-size:13px;font-weight:700;padding:8px 6px;border:0;border-radius:8px;background:none;color:#64748b;cursor:pointer}
-.wl-tb button[aria-pressed=true]{background:#fff;color:#0f2747;box-shadow:0 1px 2px rgba(15,39,71,.12)}
 
 /* ======================================================================
    [bdNoImg]
@@ -1786,3 +1782,8 @@ section.band .sey{display:none}
 .bdi.tri.one img{height:420px;object-fit:contain;object-position:50% 0}
 .bdi.tri.one img:nth-child(2){object-position:50% 0}
 @media(max-width:900px){.bdi.tri.one img{height:360px}}
+
+/* ======================================================================
+   [wbLoginNote]
+   ====================================================================== */
+.wl-nt{margin-top:-4px;font-size:12.5px;line-height:1.5;color:#64748b}

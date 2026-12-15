@@ -7,7 +7,7 @@ const EN=()=>document.documentElement.classList.contains("en"),t=(k,e)=>EN()?e:k
 let auto=false,gen=0;
 /* 지금 단계: n 단계 번호 · m 안내 문구 · l 버튼 글자 · a 버튼 동작 · d 자동 시연에서 다음 동작까지 기다리는 시간 · w 데모 자체 타이머를 기다리는 중 · done 끝 */
 function st(){const S=W.S(),V=W.VOTE,x=S.cur&&W.SK(S.cur);
- if(S.v!=="app")return{n:1,m:t("1단계 · 사전등록하신 면허번호로 로그인합니다. 면허번호가 없는 분은 성함과 휴대폰 번호 뒤 4자리를 씁니다.","Step 1 · Log in with your registered license number, or with your name and the last 4 digits of your phone if you have none."),l:t("로그인 누르기","Press Log in"),a:W.login,d:1500};
+ if(S.v!=="app")return{n:1,m:t("1단계 · 사전등록하신 성함과 면허번호로 로그인합니다. 면허번호가 없는 분은 휴대폰 번호 뒤 4자리를 입력합니다.","Step 1 · Log in with your pre-registered name and license number. Without a license number, enter the last 4 digits of your phone number."),l:t("로그인 누르기","Press Log in"),a:W.login,d:1500};
  if(W.agreeOpen())return{n:2,m:t("입장 전 안내(세션별 입장·퇴장, 시청 환경, 저작권)에 동의하면 강의장에 들어갑니다.","Agree to the notice (per-session entry and exit, viewing environment, copyright) to enter the room."),l:t("동의하고 입장하기","Agree and enter"),a:W.agree,d:1600};
  if(!S.done[1])return{n:2,m:t("2단계 · 프로그램에서 지금 진행 중인 세션의 ‘강의장 입장하기’를 누릅니다. 입장 시각이 바로 기록됩니다.","Step 2 · Press ‘Enter room’ for the live session in the program. Your entry time is recorded right away."),l:t("Session 2 강의장 입장하기","Enter Session 2"),a:W.enter,d:900};
  const inV=S.cur===V.k||S.vote>0||S.vRes;
