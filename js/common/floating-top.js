@@ -1,0 +1,2 @@
+/* [퍼블] 떠 있는 TOP 버튼 */
+{const b=document.getElementById("ftop");if(b){const u=()=>{const m=document.documentElement.scrollHeight-innerHeight;b.classList.toggle("show",scrollY>500);b.style.setProperty("--sp",m>0?Math.min(1,scrollY/m):0)};addEventListener("scroll",u,{passive:true});u()}if(b)b.addEventListener("click",()=>window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}))}
