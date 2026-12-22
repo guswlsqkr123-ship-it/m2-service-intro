@@ -1798,7 +1798,7 @@ header.top .bgA .fw{display:none!important}
 header.top.ion .bgA{animation:lxHall 2.6s var(--lux) both;transform-origin:59% 66%}
 @keyframes lxHall{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
 header.top .hbg{overflow:hidden}
-header.top .hbg::after{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:38%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(207,230,255,.06) 45%,rgba(232,214,170,.05) 55%,transparent);transform:translateX(-120%) skewX(-12deg);animation:lxSheen 16s var(--luxio) 2.2s infinite}
+header.top .hbg::after{content:"";position:absolute;top:-20%;bottom:-20%;left:0;width:38%;pointer-events:none;background:linear-gradient(100deg,transparent,rgba(207,230,255,.04) 45%,rgba(232,214,170,.035) 55%,transparent);transform:translateX(-120%) skewX(-12deg);animation:lxSheen 16s var(--luxio) 2.2s infinite}
 @keyframes lxSheen{0%{transform:translateX(-120%) skewX(-12deg)}38%,100%{transform:translateX(330%) skewX(-12deg)}}
 /* 로고 */
 body header.top.ion .brand.logo{animation:lxIn 1.2s var(--lux) .15s both!important}
@@ -1839,3 +1839,22 @@ body header.top.ion .iq{animation:lxIn 1.1s var(--lux) both!important;animation-
 #pgCur::before,#pgCur::after{content:"";position:absolute;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,#c8a96a 30%,#e6d3a3 50%,#c8a96a 70%,transparent)}
 #pgCur::before{top:0}#pgCur::after{bottom:0}
 @media(prefers-reduced-motion:reduce){header.top .hbg::after{display:none}header.top.ion .bgA{animation:none}html body header.top.ion :is(.brand.logo,h1 .nw,h1 em.hl,.lede,.icta-row,.hero-cta,.iqh,.iq),html body header.top em.hl::after{animation:none!important}}
+
+/* ======================================================================
+   [introNavy]
+   ====================================================================== */
+/* 인트로 배경: 깊은 남색 + 문 쪽만 은은하게 밝게, 원근선은 더 옅게, 화면 양 끝은 서서히 사라지게 */
+body header.top{background:radial-gradient(70% 60% at 62% 58%,#123a72 0%,rgba(18,58,114,0) 70%),linear-gradient(165deg,#0b2550 0%,#081b3c 50%,#05122a 100%)!important}
+header.top::after{background:radial-gradient(120% 90% at 40% 40%,transparent 50%,rgba(2,8,22,.45))!important}
+header.top #bgAg stop:first-child{stop-opacity:.12}
+header.top .bgA .fl line{stroke-opacity:.15!important}
+header.top .bgA .ce line{stroke-opacity:.07!important}
+header.top .bgA .ce .cl{animation:none!important;stroke-opacity:.1!important}
+@media(min-width:701px){header.top .bgA{-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 8%,#000 30%,#000 82%,rgba(0,0,0,.4) 100%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 8%,#000 30%,#000 82%,rgba(0,0,0,.4) 100%)}}
+/* 바로가기 타일·보조 버튼: 남색 위에서 뜨지 않게 */
+.iq{background:rgba(255,255,255,.045);border-color:rgba(255,255,255,.11)}
+.iq:hover,.iq:focus-visible{background:rgba(255,255,255,.08)}
+.iqh{color:#8fb3dc}
+#pgCur{background:#081b3c}
+/* 문 뒤 벽: 위로 갈수록 사라지게 */
+header.top .cx-wall{background:linear-gradient(rgba(214,228,248,0),rgba(214,228,248,.07) 45%,rgba(214,228,248,.05))}
