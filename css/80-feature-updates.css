@@ -1916,3 +1916,30 @@ body.pg-intro .hero-down i::after{background:var(--i-navy)}
    ====================================================================== */
 /* 첫 화면: 인트로에서는 워터마크 숨김 */
 body.pg-intro .wmark{display:none!important}
+html body header.top h1{font-size:clamp(32px,3.3vw,54px)}
+/* 첫 화면 좌우 분할: 왼쪽 네이비 문구, 오른쪽 뉴트럴 면에 서비스 목록 */
+@media(min-width:701px){
+html body.pg-intro header.top>.wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);column-gap:clamp(48px,7vw,120px);align-items:center}
+html body.pg-intro header.top{padding-bottom:clamp(16px,3vh,40px)!important}
+html body.pg-intro .hero-down{display:none!important}
+html body.pg-intro header.top .iqk{margin-top:0!important}
+html body.pg-intro header.top .iqk::before{left:calc(-1 * clamp(24px,3.5vw,60px));right:-100vw;top:-100vh;height:300vh}
+html body.pg-intro .iqt{display:none!important}
+html body.pg-intro .iqh{margin-bottom:6px;font-size:13px}
+html body.pg-intro .iqr{display:grid!important;grid-auto-flow:row!important;grid-template-columns:1fr 1fr!important;grid-auto-columns:auto!important;gap:0 32px!important;overflow:visible!important}
+html body.pg-intro .iq{display:grid;grid-template-columns:30px 1fr;grid-template-rows:auto auto;align-content:start;column-gap:10px;row-gap:2px;align-items:start;padding:15px 22px 15px 0!important;background:transparent!important;border:0!important;border-bottom:1px solid rgba(11,27,58,.12)!important;border-radius:0;transform:none!important;animation-name:lxIn}
+html body.pg-intro .iq::before{display:none}
+html body.pg-intro .iq i{grid-row:1/3;padding-top:2px}
+html body.pg-intro .iq b{margin-top:0;font-size:15px}
+html body.pg-intro .iq small{display:block!important;font-size:12.5px}
+html body.pg-intro .iq em{top:50%;margin-top:-5px;right:2px}
+@media(hover:hover){html body.pg-intro .iq:hover b{color:var(--i-brass)}}
+}
+html .ixd{display:none!important}
+@media(max-width:700px){
+html body.pg-intro .iqr{display:grid!important;grid-auto-flow:row!important;grid-template-columns:1fr 1fr!important;grid-auto-columns:auto!important;gap:0 16px!important;overflow:visible!important;margin-right:0!important;padding-right:0!important}
+html body.pg-intro .iq{display:flex;flex-direction:row;align-items:center;gap:8px;padding:11px 0!important;background:transparent!important;border:0!important;border-bottom:1px solid rgba(11,27,58,.12)!important;border-radius:0}
+html body.pg-intro .iq i svg{width:18px!important;height:18px!important}
+html body.pg-intro .iq b{margin:0;font-size:13px}
+html body.pg-intro .iq em,html body.pg-intro .iqt{display:none!important}
+}
