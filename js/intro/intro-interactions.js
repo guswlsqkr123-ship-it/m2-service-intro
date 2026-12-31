@@ -6,6 +6,7 @@ if(H){
 const fine=matchMedia("(hover:hover) and (pointer:fine)").matches,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 H.classList.add("ion");
 /* "행사 체험해 보기" 보조 버튼: 체험(투어) 시작 화면 열기 */
+H.querySelectorAll(".ixd [data-cnt]").forEach(el=>{const n=+el.dataset.cnt;if(RM||!n)return;el.textContent="0";const t0=performance.now()+1300,D=1400;const f=now=>{const p=Math.min(1,Math.max(0,(now-t0)/D)),e=1-Math.pow(1-p,4);el.textContent=Math.round(n*e).toLocaleString();if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
 const TB=H.querySelector("#ictaTour");if(TB)TB.addEventListener("click",()=>{if(window.__tourOpen)window.__tourOpen(null,null,null)});
 /* 서비스 바로가기 설명 한 줄: 기본 접힘, "설명 펼치기"를 누르면 타일 전체에 표시 */
 const IQ=H.querySelector(".iqk"),IT=H.querySelector("#iqT");

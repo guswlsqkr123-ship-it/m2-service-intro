@@ -1835,5 +1835,8 @@ window.M2_I18N_EN={
 "기본 남색 9mm · 로고 인쇄 가능(세부 내용 협의)":"Navy 9mm by default · logo printing available (details agreed per event)",
 "면허번호가 없는 선생님께서는 휴대폰 번호 뒤 4자리를 입력해 주세요.":"If you do not have a license number, please enter the last 4 digits of your phone number.",
 "사전등록하신 성함과 면허번호로 로그인합니다. 면허번호가 없는 분은 휴대폰 번호 뒤 4자리를 입력합니다.":"Log in with the name and license number you pre-registered with. Without a license number, enter the last 4 digits of your phone number.",
-"행사 체험해 보기":"Try an event day"
+"행사 체험해 보기":"Try an event day",
+"1일차":"Day 1",
+"등록구분별 입장":"Check-ins by category",
+"LIVE · 1일차 09:12":"LIVE · Day 1 09:12"
 };
