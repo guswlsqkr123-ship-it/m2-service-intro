@@ -1838,5 +1838,6 @@ window.M2_I18N_EN={
 "행사 체험해 보기":"Try an event day",
 "1일차":"Day 1",
 "등록구분별 입장":"Check-ins by category",
-"LIVE · 1일차 09:12":"LIVE · Day 1 09:12"
+"LIVE · 1일차 09:12":"LIVE · Day 1 09:12",
+"실제 행사 현장 · 좌장석 Q&A 화면":"At a real event · Q&A on the chair's desk"
 };
