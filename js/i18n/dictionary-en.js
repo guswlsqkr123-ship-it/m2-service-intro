@@ -2,6 +2,9 @@
    국문 문구를 새로 넣거나 고치면 같은 문구를 키로 영문을 추가해 주세요.
    가운데를 가린 이름·소속(홍*동 등)은 번역하지 않습니다. */
 window.M2_I18N_EN={
+"참가자 또는 주최자가 되어 행사 준비부터 종료 후까지 순서대로 체험해 보세요.":"Walk through the event as an attendee or organizer, from preparation to follow-up.",
+"입장 QR":"Entry QR",
+"퇴장 태그":"Exit tag",
 "여기를 눌러 검색해 보세요":"Tap here to search",
 "클릭하세요":"Click here",
 "카테고리를 눌러 보세요":"Tap a category",
@@ -301,7 +304,6 @@ window.M2_I18N_EN={
 "디너장 입구 PDP · 노트북과 스캐너 연결":"PDP at the dinner hall entrance · laptop and scanner connected",
 "명찰 태그하기":"Tag a badge",
 "사이트 홈으로":"Go to site home",
-"참가자·주최자의 하루를 직접 체험해 보세요":"Live a day as an attendee or organizer",
 "등록비":"Fee",
 "사전등록 전문의 50,000원":"Pre-registration, specialists KRW 50,000",
 "전공의·간호사·응급구조사 20,000원":"Residents, nurses, EMTs KRW 20,000",
@@ -369,7 +371,6 @@ window.M2_I18N_EN={
 "사진 크게 보기":"View photo large",
 "이전 사진":"Previous photo",
 "다음 사진":"Next photo",
-"상황별 행사 체험해 보기":"Try the event, role by role",
 "직접 체험해 보세요":"Try it yourself",
 "사전등록 정보(이름·소속·면허번호·구분·연락처·메일주소)에 일자별 입장·퇴장·체류시간·평점을 붙여 한 줄로 정리합니다. 출결 기기가 PC든 아이패드든 데이터는 같습니다. 평점은 의사(전문의·전공의)만 산출하고, 퇴장 기록이 없으면 0점입니다.":"Each row joins the registration info (name, affiliation, license no., category, phone, email) with that day's check-in, check-out, stay and points. The data is the same whether PCs or iPads are used. Points apply to physicians (specialists and residents) only; no check-out record means 0 points.",
 "연락처":"Phone",
@@ -1824,7 +1825,6 @@ window.M2_I18N_EN={
 "기본 남색 9mm · 로고 인쇄 가능(세부 내용 협의)":"Navy 9mm by default · logo printing available (details agreed per event)",
 "면허번호가 없는 선생님께서는 휴대폰 번호 뒤 4자리를 입력해 주세요.":"If you do not have a license number, please enter the last 4 digits of your phone number.",
 "사전등록하신 성함과 면허번호로 로그인합니다. 면허번호가 없는 분은 휴대폰 번호 뒤 4자리를 입력합니다.":"Log in with the name and license number you pre-registered with. Without a license number, enter the last 4 digits of your phone number.",
-"행사 체험해 보기":"Try an event day",
 "1일차":"Day 1",
 "등록구분별 입장":"Check-ins by category",
 "LIVE · 1일차 09:12":"LIVE · Day 1 09:12",

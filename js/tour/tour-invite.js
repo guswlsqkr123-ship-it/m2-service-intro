@@ -16,8 +16,8 @@ C.addEventListener("click",e=>{if(e.target.closest(".tix,.tin")){done(1);return}
 C.addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.matches("input"))C.querySelector(".tiy").click();if(e.key==="Escape")done(1)});
 new MutationObserver(()=>{const a=C.querySelector("#tiNm").value,b=C.querySelector("#tiOg").value;html();C.querySelector("#tiNm").value=a;C.querySelector("#tiOg").value=b}).observe(document.documentElement,{attributes:true,attributeFilter:["class"]});
 const ask=()=>{if(!document.getElementById("tour").classList.contains("on")){C.classList.add("on");try{sessionStorage.setItem("m2TourOnce","1")}catch(e){}}};
-/* 모바일(700px 이하): 인트로 화면에는 체험 카드가 이미 있으므로, 인트로를 지나 다른 화면으로 넘어간 뒤에 한 번 띄움 */
-const onIntro=()=>document.body.classList.contains("pg-intro"),mob=()=>matchMedia("(max-width:700px)").matches;
-if(!asked)setTimeout(function wait(){if(mob()&&onIntro()){const o=new MutationObserver(()=>{if(!onIntro()){o.disconnect();setTimeout(ask,1600)}});o.observe(document.body,{attributes:true,attributeFilter:["class"]});return}ask()},3500);else F.classList.add("show");
+/* 인트로 화면에는 체험 카드가 이미 있으므로, 인트로를 지나 다른 화면으로 넘어간 뒤에 한 번 띄움 */
+const onIntro=()=>document.body.classList.contains("pg-intro");
+if(!asked)setTimeout(function wait(){if(onIntro()){const o=new MutationObserver(()=>{if(!onIntro()){o.disconnect();setTimeout(ask,1600)}});o.observe(document.body,{attributes:true,attributeFilter:["class"]});return}ask()},3500);else F.classList.add("show");
 {const T=document.getElementById("tour");if(T)new MutationObserver(()=>{if(T.classList.contains("on")){F.classList.remove("show","hi");C.classList.remove("on")}else if(!C.classList.contains("on"))F.classList.add("show")}).observe(T,{attributes:true,attributeFilter:["class"]})}
 }
