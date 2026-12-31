@@ -1,7 +1,7 @@
-/* [퍼블] 90-intro-hero.css — 첫 화면(인트로): 왼쪽 브랜드 문구·빛 배경, 오른쪽 행사 체험 카드·서비스 카드
+/* [퍼블] 90-intro-hero.css — 첫 화면(인트로): 왼쪽 브랜드 문구·빛 배경, 오른쪽 서비스 카드(좁은 화면은 행사 체험 카드 포함)
    색: --i-navy 네이비 · --i-sap 사파이어 · --i-mist 블루그레이 · --i-neu 뉴트럴 · --i-brass 브라스 (80-feature-updates.css의 :root)
    동작: js/intro/intro-hero.js
-   화면 폭: 1000px 이상 좌우 분할, 그보다 좁으면 문구 → 체험 카드 → 서비스 카드 순서로 쌓음 */
+   화면 폭: 1000px 이상 좌우 분할(서비스 카드만, 마우스를 올리면 사진 표시), 그보다 좁으면 문구 → 체험 카드 → 서비스 카드 순서로 쌓음 */
 
 /* ---------- 뼈대 ---------- */
 header.top{position:relative;display:flex;flex-direction:column;min-height:100vh;min-height:100svh;background:var(--i-neu);color:var(--i-navy);word-break:keep-all}
@@ -58,6 +58,8 @@ header.top .langsw.hl:focus-visible{outline:3px solid var(--i-brass);outline-off
 .hx-list{flex:1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(0,auto);gap:10px;margin:0;padding:0;list-style:none}
 .hx-list li{display:flex;margin:0;padding:0}
 .hx-item{position:relative;flex:1;min-width:0;display:flex;flex-direction:column;gap:12px;padding:14px;border-radius:12px;background:#fbf9f5;box-shadow:inset 0 0 0 1px rgba(11,27,58,.10);color:var(--i-navy);text-decoration:none;transition:background .25s ease,box-shadow .25s ease}
+/* 사진: 데스크톱 전용. 좁은 화면에서는 내려받지도 않음(loading="lazy") */
+.hx-ph{display:none}
 .hx-ic{flex:none;display:grid;place-items:center;width:38px;height:38px;border-radius:10px;background:#e9edf6;color:var(--i-sap);transition:background .25s ease,color .25s ease}
 .hx-ic svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .hx-tx{min-width:0}
@@ -112,15 +114,35 @@ header.top .langsw.hl:focus-visible{outline:3px solid var(--i-brass);outline-off
  header.top h1{font-size:clamp(32px,3.35vw,64px)}
  .hx-lede{margin-top:clamp(18px,3vh,30px);font-size:clamp(15px,1.15vw,19px)}
  .hx-cta{margin-top:clamp(24px,4vh,42px);height:58px}
- .hx-tour{flex:0 0 auto;padding:clamp(20px,3.2vh,36px) clamp(24px,2.2vw,40px);row-gap:clamp(16px,2.8vh,30px)}
- .hx-tour-t b{font-size:clamp(24px,2vw,36px)}
- .hx-tour-t small{font-size:clamp(14px,1.05vw,17px)}
- .hx-tour-go{width:clamp(50px,4vw,64px);height:clamp(50px,4vw,64px)}
- .hx-list{grid-auto-rows:minmax(58px,1fr)}
- .hx-item{padding:8px 46px 8px 16px}
- .hx-ic{width:clamp(38px,3vw,48px);height:clamp(38px,3vw,48px)}
- .hx-tx b{font-size:clamp(15px,1.15vw,19px)}
- .hx-tx small{font-size:clamp(13px,.92vw,15px)}
+ .hx-tour{display:none}
+ .hx-nav h2{margin-bottom:clamp(14px,2.2vh,22px);font-size:clamp(20px,1.6vw,28px)}
+ .hx-list{grid-auto-rows:minmax(58px,1fr);gap:clamp(8px,1.3vh,14px)}
+ .hx-item{isolation:isolate;overflow:hidden;gap:clamp(14px,1.2vw,20px);padding:8px 48px 8px clamp(16px,1.4vw,24px)}
+ .hx-ic{width:clamp(40px,3.2vw,54px);height:clamp(40px,3.2vw,54px);transition:background .35s ease,color .35s ease}
+ .hx-ic svg{width:52%;height:52%}
+ .hx-tx b{font-size:clamp(16px,1.25vw,21px);transition:color .35s ease}
+ .hx-tx small{font-size:clamp(13px,.95vw,16px);transition:color .35s ease}
+ .hx-item .hx-ar{transition:color .35s ease,transform .35s var(--lux)}
+
+ /* 사진: 카드 뒤에 깔아 두고, 마우스나 키보드 초점이 오면 나타남. 글자 쪽은 네이비로 덮어 대비를 유지 */
+ .hx-item:focus-visible{outline:3px solid var(--i-brass);outline-offset:2px}
+ .hx-ph{display:block;position:absolute;z-index:-1;inset:0;overflow:hidden;background:var(--i-navy);opacity:0;transition:opacity .35s ease}
+ .hx-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--i-navy) 30%,rgba(11,27,58,.87) 58%,rgba(11,27,58,.74) 78%,rgba(11,27,58,.35))}
+ .hx-ph img{position:absolute;top:0;right:0;width:70%;height:100%;object-fit:cover;transform:scale(1.1);transform-origin:100% 50%;transition:transform 1.2s var(--lux)}
+ .hx-item:is(:focus-visible,:active) .hx-ph{opacity:1}
+ .hx-item:is(:focus-visible,:active) .hx-ph img{transform:none}
+ .hx-item:is(:focus-visible,:active) .hx-ic{background:rgba(255,255,255,.16);color:#fff}
+ .hx-item:is(:focus-visible,:active) .hx-tx b{color:#fff}
+ .hx-item:is(:focus-visible,:active) .hx-tx small{color:#eef2fa}
+ .hx-item:is(:focus-visible,:active) .hx-ar{color:#fff;transform:translateX(4px)}
+}
+@media(min-width:1000px) and (hover:hover){
+ .hx-item:hover .hx-ph{opacity:1}
+ .hx-item:hover .hx-ph img{transform:none}
+ .hx-item:hover .hx-ic{background:rgba(255,255,255,.16);color:#fff}
+ .hx-item:hover .hx-tx b{color:#fff}
+ .hx-item:hover .hx-tx small{color:#eef2fa}
+ .hx-item:hover .hx-ar{color:#fff;transform:translateX(4px)}
 }
 
 /* ---------- 첫 진입: 제목·버튼은 바로 보이고 오른쪽 카드만 순서대로 나타남 ---------- */
