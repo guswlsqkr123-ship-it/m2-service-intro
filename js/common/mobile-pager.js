@@ -12,7 +12,7 @@ document.querySelectorAll(".mdx").forEach(m=>{const v=m.querySelector(".mdx-view
  const [bp,bc,bn,sh]=pg.children;
  const draw=()=>{const L=T(),i=cur(),pr=L[i-1],nx=L[i+1],en=EN();
   bp.hidden=!pr;bn.hidden=!nx;bp.innerHTML='<i aria-hidden="true"></i><span><small>'+(en?"Previous":"이전")+'</small>'+nm(pr)+'</span>';bn.innerHTML='<span><small>'+(en?"Next":"다음")+'</small>'+nm(nx)+'</span><i aria-hidden="true"></i>';
-  bc.textContent=(i+1)+" / "+L.length;sh.textContent=en?"You can also swipe the details sideways to move to the next item.":"상세 화면을 옆으로 넘기셔도 다음 항목으로 이동합니다."};
+  bc.textContent=(i+1)+" / "+L.length;sh.textContent=en?"You can also swipe the details sideways to move to the next item.":"옆으로 넘기면 다음 항목이 나옵니다."};
  const go=(j,dir)=>{const L=T();if(j<0||j>=L.length){v.classList.remove("bump");void v.offsetWidth;v.classList.add("bump");return}
   L[j].click();const P=m.querySelector('.mdx-panel[data-k="'+L[j].dataset.k+'"]');if(P&&dir){P.classList.remove("sw-l","sw-r");void P.offsetWidth;P.classList.add(dir)}
   nav.scrollTo({left:L[j].offsetLeft-nav.offsetLeft-(nav.clientWidth-L[j].offsetWidth)/2,behavior:"smooth"})};
