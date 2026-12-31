@@ -253,7 +253,7 @@ if(B&&P5){
   const nt=$("wbNt"),openI=[...nt.children].findIndex(x=>x.classList.contains("open"));nt.innerHTML="";
   [[1,t("긴급","Urgent"),t("영상이 끊길 때는 화면을 새로고침해 주세요","If the video stops, please refresh the page"),t("일부 네트워크 환경에서 영상이 잠시 멈출 수 있습니다. 새로고침 후에도 계속되면 FAQ의 기술지원 안내를 확인해 주세요.","The video may pause briefly on some networks. If it continues after refreshing, see the tech support guide in the FAQ.")],
    [0,t("안내","Info"),t("세션별 입장·퇴장과 평점 인정 안내","Per-session entry, exit and credits"),t("출결은 세션마다 입장·퇴장을 따로 기록해 시청 시간을 합산합니다. 세션을 마치시면 강의 화면 아래의 퇴장 버튼을 누르고, 다음 세션은 프로그램에서 다시 입장해 주세요.","Attendance records entry and exit separately for each session and adds up your viewing time. When a session ends, press the leave button below the video, then enter the next session from the program.")],
-   [0,t("안내","Info"),t("점심시간 송출 안내","Lunch break streaming"),t("12:00부터 13:00까지는 송출이 잠시 멈추며, Session 3는 13:00에 시작합니다.","Streaming pauses from 12:00 to 13:00, and Session 3 starts at 13:00.")],
+   [0,t("안내","Info"),t("점심시간 송출 안내","Lunch break streaming"),t("12:00부터 13:00까지는 송출이 잠시 멈추며, Session 3은 13:00에 시작합니다.","Streaming pauses from 12:00 to 13:00, and Session 3 starts at 13:00.")],
    [0,t("안내","Info"),t("참가증 출력 안내","Attendance certificate"),t("마이페이지에서 오늘의 시청 기록과 함께 참가증을 바로 출력하실 수 있습니다.","You can print your attendance certificate with today's viewing record from My page.")]]
   .forEach((n,k)=>{const e=document.createElement("li"),o=k===openI;if(o)e.className="open";
    e.innerHTML='<button type="button" aria-expanded="'+o+'"><em'+(n[0]?' class="u"':"")+">"+esc(n[1])+"</em><span>"+esc(n[2])+"</span></button><div>"+esc(n[3])+"</div>";
