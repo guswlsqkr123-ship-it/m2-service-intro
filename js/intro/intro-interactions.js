@@ -5,6 +5,8 @@ const H=document.querySelector("header.top");
 if(H){
 const fine=matchMedia("(hover:hover) and (pointer:fine)").matches,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 H.classList.add("ion");
+/* "행사 체험해 보기" 보조 버튼: 체험(투어) 시작 화면 열기 */
+const TB=H.querySelector("#ictaTour");if(TB)TB.addEventListener("click",()=>{if(window.__tourOpen)window.__tourOpen(null,null,null)});
 /* 서비스 바로가기 설명 한 줄: 기본 접힘, "설명 펼치기"를 누르면 타일 전체에 표시 */
 const IQ=H.querySelector(".iqk"),IT=H.querySelector("#iqT");
 if(IQ&&IT){const EN=()=>document.documentElement.classList.contains("en");
