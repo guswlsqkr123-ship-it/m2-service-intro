@@ -1,22 +1,19 @@
-/* [퍼블] 첫 화면: 체험 카드 열기, 서비스 카드와 왼쪽 배경 빛 연결, 스크롤·키·스와이프로 개요 이동 */
+/* [퍼블] 첫 화면: 서비스 카드와 왼쪽 배경 빛 연결, 스크롤·키·스와이프로 개요 이동 */
 (function(){
 const H=document.querySelector("header.top");if(!H)return;
 const isIntro=()=>document.body.classList.contains("pg-intro");
 H.classList.add("ion");
-
-/* 행사 체험 카드: 역할 선택 화면 열기 */
-H.querySelector("#hxTour").addEventListener("click",()=>window.__tourOpen&&window.__tourOpen(null,null,null));
 
 /* 카드에 마우스·키보드 초점이 오면 빛의 위치(--ax, --ay)와 색조(--cool, --warm)를 조금 바꾸고, 벗어나면 기본값으로 되돌림 */
 const bg=H.querySelector(".hx-bg"),cards=[...H.querySelectorAll(".hx-item")];
 const still=matchMedia("(prefers-reduced-motion: reduce), (max-width: 999px)");
 let back=0;
 const aim=el=>{clearTimeout(back);if(still.matches)return;
- const i=cards.indexOf(el),row=i<0?-1:Math.floor(i/2),warm=i<0?1:i/(cards.length-1);
- bg.style.setProperty("--ax",(i%2===1?7:3)+"%");bg.style.setProperty("--ay",((row-1.5)*4).toFixed(1)+"%");
+ const i=cards.indexOf(el),row=Math.floor(i/2),warm=i/(cards.length-1);
+ bg.style.setProperty("--ax",(i%2===1?7:3)+"%");bg.style.setProperty("--ay",((row-2)*4).toFixed(1)+"%");
  bg.style.setProperty("--warm",warm.toFixed(2));bg.style.setProperty("--cool",(1-warm).toFixed(2))};
 const rest=()=>{clearTimeout(back);back=setTimeout(()=>["--ax","--ay","--warm","--cool"].forEach(k=>bg.style.removeProperty(k)),140)};
-H.querySelectorAll(".hx-item,.hx-tour").forEach(el=>{
+cards.forEach(el=>{
  el.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse")aim(el)});el.addEventListener("pointerleave",rest);
  el.addEventListener("focus",()=>{if(el.matches(":focus-visible"))aim(el)});el.addEventListener("blur",rest)});
 

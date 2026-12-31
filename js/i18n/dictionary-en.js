@@ -2,9 +2,6 @@
    국문 문구를 새로 넣거나 고치면 같은 문구를 키로 영문을 추가해 주세요.
    가운데를 가린 이름·소속(홍*동 등)은 번역하지 않습니다. */
 window.M2_I18N_EN={
-"참가자 또는 주최자가 되어 행사 준비부터 종료 후까지 순서대로 체험해 보세요.":"Walk through the event as an attendee or organizer, from preparation to follow-up.",
-"입장 QR":"Entry QR",
-"퇴장 태그":"Exit tag",
 "여기를 눌러 검색해 보세요":"Tap here to search",
 "클릭하세요":"Click here",
 "카테고리를 눌러 보세요":"Tap a category",
