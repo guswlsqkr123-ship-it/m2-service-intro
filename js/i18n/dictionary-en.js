@@ -1828,7 +1828,6 @@ window.M2_I18N_EN={
 "1일차":"Day 1",
 "등록구분별 입장":"Check-ins by category",
 "LIVE · 1일차 09:12":"LIVE · Day 1 09:12",
-"실제 행사 현장 · 좌장석 Q&A 화면":"At a real event · Q&A on the chair's desk",
 "문자로 받은 QR로 명찰을 출력하고, 그 명찰의 QR로 입장·퇴장과 강의장별 출결을 기록합니다.":"Attendees print their badge with the QR they received by text, then use the badge QR for check-in, check-out and room attendance.",
 "옆으로 넘기면 다음 항목이 나옵니다.":"Swipe sideways for the next item.",
 "케이스 없이 두꺼운 용지에 출력해 바로 줄에 끼웁니다.":"Printed on thick stock and attached straight to a lanyard, no holder.",
